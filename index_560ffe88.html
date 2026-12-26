@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trivanta Global is a diversified business group building businesses, connecting markets and creating opportunities.">
+  <meta name="theme-color" content="#081629">
+  <title>Trivanta Global | A Diversified Business Group</title>
+  <style>
+    :root{--navy:#081629;--navy2:#102743;--blue:#2878e8;--sky:#69b7ff;--ink:#14243a;--muted:#66758a;--paper:#f5f8fc;--line:#e5ebf3;--white:#fff;--gold:#d7b56d}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:#061120;color:#c8d5e5;font-size:12px;letter-spacing:.08em;padding:9px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,22,41,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#fff}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.11em;font-size:18px}.mark{width:38px;height:38px;border:1px solid rgba(105,183,255,.6);border-radius:11px;display:grid;place-items:center;color:var(--sky);font-size:19px;font-weight:800;background:linear-gradient(145deg,rgba(40,120,232,.22),rgba(255,255,255,.03))}
+    .brand small{display:block;font-size:9px;letter-spacing:.23em;color:#9eb2ca;font-weight:600;margin-top:-3px}
+    .navlinks{display:flex;align-items:center;gap:27px;font-size:13px;color:#d3deeb}.navlinks a:hover{color:var(--sky)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:7px;background:var(--blue);color:white;font-weight:700;font-size:13px;transition:.2s;border:1px solid var(--blue)}
+    .nav-cta:hover,.btn:hover{background:#1765d0;transform:translateY(-2px)}.menu-btn{display:none;background:none;border:1px solid #53647a;color:#fff;border-radius:7px;padding:8px 11px;font-size:20px}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 25%,rgba(40,120,232,.25),transparent 34%),linear-gradient(120deg,#081629 0%,#0d2340 60%,#102d4c 100%);color:#fff;padding:112px 0 105px}
+    .hero:before{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(105,183,255,.13);border-radius:50%;right:-120px;top:-200px;box-shadow:0 0 0 55px rgba(105,183,255,.025),0 0 0 110px rgba(105,183,255,.02)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;position:relative}
+    .eyebrow{color:var(--sky);font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:27px;height:1px;background:var(--sky)}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.06;letter-spacing:-.045em;margin:22px 0 20px;font-weight:800}h1 span{color:var(--sky)}
+    .hero p{max-width:590px;color:#c0cede;font-size:17px;line-height:1.8;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:7px;border:1px solid #71839a;color:#fff;font-size:13px;font-weight:700}.btn-outline:hover{border-color:var(--sky);color:var(--sky)}
+    .hero-panel{border:1px solid rgba(255,255,255,.15);background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));border-radius:18px;padding:27px;box-shadow:0 24px 70px rgba(0,0,0,.2)}
+    .panel-kicker{color:#9eb5cf;font-size:10px;letter-spacing:.2em;font-weight:800}.panel-title{font-size:21px;font-weight:750;margin:9px 0 21px}.pill-list{display:grid;gap:11px}.pill{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:9px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.07);font-size:13px;color:#e5edf7}.pill b{width:27px;height:27px;display:grid;place-items:center;border-radius:7px;background:rgba(40,120,232,.22);color:#8bc8ff}
+    section{padding:88px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head.center{text-align:center;margin:0 auto 42px}.section-tag{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.035em;margin:12px 0;color:var(--navy)}.section-head p{color:var(--muted);margin:0;font-size:15px}
+    .intro{background:#fff}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.intro-copy p{color:var(--muted);font-size:15px}.principles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:27px}.principle{border-left:2px solid var(--blue);padding:3px 0 3px 13px}.principle strong{display:block;color:var(--navy);font-size:14px}.principle span{color:var(--muted);font-size:12px}
+    .statement{background:var(--paper);border:1px solid var(--line);padding:32px;border-radius:15px;position:relative}.statement:before{content:"“";font-family:Georgia,serif;font-size:90px;line-height:.7;color:#c9ddf7}.statement blockquote{margin:15px 0 20px;font-size:25px;line-height:1.35;font-weight:750;color:var(--navy);letter-spacing:-.025em}.statement small{color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-size:10px;font-weight:800}
+    .business{background:var(--paper)}.business-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.business-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:27px;transition:.25s;min-height:220px}.business-card:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(16,39,67,.08);border-color:#c7dcf6}.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.icon{width:45px;height:45px;border-radius:11px;background:#eaf3ff;color:var(--blue);display:grid;place-items:center;font-size:21px}.status{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#16845b;background:#e8f7f0;padding:6px 9px;border-radius:30px}.status.planned{color:#8b6720;background:#fff5dc}.business-card h3{margin:0 0 8px;font-size:20px;color:var(--navy)}.business-card p{margin:0;color:var(--muted);font-size:13px}.subbrands{display:grid;gap:9px;margin-top:17px}.subbrand{padding:10px 12px;border-radius:7px;background:#f6f9fd;font-size:13px;font-weight:700;color:#243b57}.subbrand span{display:block;color:#7b8ba0;font-size:11px;font-weight:500}
+    .future{background:#fff}.future-box{background:linear-gradient(120deg,#0b1e35,#143b62);border-radius:16px;padding:42px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px}.future-box h3{font-size:27px;margin:0 0 8px}.future-box p{color:#c1d0e1;margin:0;max-width:650px;font-size:14px}.future-icon{font-size:45px;color:#8bc8ff}
+    .values{background:#f5f8fc}.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.value{background:#fff;border:1px solid var(--line);padding:24px;border-radius:12px}.value strong{display:block;color:var(--navy);margin:13px 0 5px}.value p{font-size:13px;color:var(--muted);margin:0}.value .icon{width:39px;height:39px;font-size:18px}
+    .contact{background:#fff}.contact-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}.contact-info p{color:var(--muted);font-size:14px}.contact-note{margin-top:24px;padding:17px;border-radius:9px;background:var(--paper);color:#66758a;font-size:12px}.contact-form{display:grid;gap:13px}.field{display:grid;gap:6px}.field label{font-size:12px;font-weight:700;color:#33465e}.field input,.field textarea,.field select{width:100%;border:1px solid #dce4ee;border-radius:7px;padding:12px 13px;font:inherit;font-size:13px;outline:none;background:#fff}.field input:focus,.field textarea:focus,.field select:focus{border-color:#6da9ed;box-shadow:0 0 0 3px rgba(40,120,232,.1)}.field textarea{min-height:115px;resize:vertical}.form-msg{font-size:12px;color:#16845b;min-height:18px}
+    footer{background:#061120;color:#b7c5d6;padding:37px 0 22px}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:25px;border-bottom:1px solid rgba(255,255,255,.1)}footer .brand{color:#fff}footer p{font-size:12px;color:#8fa1b7}.footer-links{display:flex;gap:19px;flex-wrap:wrap;font-size:12px}.footer-links a:hover{color:var(--sky)}.copyright{padding-top:18px;display:flex;justify-content:space-between;gap:15px;font-size:11px;color:#7f91a7}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:#081629;padding:20px 24px 25px;flex-direction:column;align-items:flex-start;gap:18px;border-top:1px solid rgba(255,255,255,.1)}.navlinks.open{display:flex}.nav-cta{display:none}.menu-btn{display:block}.hero{padding:78px 0}.hero-grid,.intro-grid,.contact-wrap{grid-template-columns:1fr;gap:35px}.hero-panel{max-width:520px}.business-grid{grid-template-columns:1fr 1fr}.future-box{align-items:flex-start;flex-direction:column}.value-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:540px){.container{width:min(100% - 32px,1160px)}.topbar .container{font-size:10px}.hero{padding:66px 0}.hero p{font-size:15px}.hero-panel{padding:20px}section{padding:66px 0}.business-grid,.value-grid{grid-template-columns:1fr}.business-card{min-height:auto}.principles{gap:12px}.statement{padding:25px}.statement blockquote{font-size:22px}.footer-top,.copyright{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}.future-box{padding:29px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>GLOBAL VISION · BUSINESS SOLUTIONS</span><span>A DIVERSIFIED BUSINESS GROUP</span></div></div>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home" aria-label="Trivanta Global home"><span class="mark">T</span><span>TRIVANTA GLOBAL<small>PARENT COMPANY</small></span></a>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#businesses">Our Businesses</a><a href="#vision">Our Vision</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let’s Connect&nbsp; →</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">A diversified business group</div>
+          <h1>Building Businesses.<br><span>Creating Possibilities.</span></h1>
+          <p>Trivanta Global brings together ambitious brands and business ventures across e-commerce and technology—creating opportunities through innovation, collaboration and a long-term vision.</p>
+          <div class="hero-actions"><a class="btn" href="#businesses">Explore Our Businesses&nbsp; →</a><a class="btn-outline" href="#about">Discover Trivanta</a></div>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-kicker">OUR BUSINESS PORTFOLIO</div>
+          <div class="panel-title">A group built to grow.</div>
+          <div class="pill-list">
+            <div class="pill"><b>01</b> E-commerce · VANTEZa</div>
+            <div class="pill"><b>02</b> Technology · MenuPilot</div>
+            <div class="pill"><b>03</b> Future Ventures · New Opportunities</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="container intro-grid">
+        <div class="intro-copy">
+          <div class="section-head"><div class="section-tag">Who we are</div><h2>One group. Multiple business possibilities.</h2><p>Trivanta Global is the parent-company vision behind a growing portfolio of independent brands and ventures. Each business focuses on its own market while sharing a commitment to quality, progress and customer value.</p></div>
+          <div class="principles">
+            <div class="principle"><strong>Entrepreneurial thinking</strong><span>Building with purpose</span></div>
+            <div class="principle"><strong>Connected markets</strong><span>Thinking beyond borders</span></div>
+            <div class="principle"><strong>Innovation-led</strong><span>Embracing better solutions</span></div>
+            <div class="principle"><strong>Long-term growth</strong><span>Creating lasting value</span></div>
+          </div>
+        </div>
+        <div class="statement"><span class="section-tag">Our philosophy</span><blockquote>Helping businesses grow through innovative solutions.</blockquote><small>Our guiding purpose</small></div>
+      </div>
+    </section>
+
+    <section class="business" id="businesses">
+      <div class="container">
+        <div class="section-head center"><div class="section-tag">Our portfolio</div><h2>Businesses under Trivanta Global</h2><p>Distinct brands. Clear focus. A shared vision for sustainable growth.</p></div>
+        <div class="business-grid">
+          <article class="business-card">
+            <div class="card-top"><div class="icon">▣</div><span class="status">Active brands</span></div>
+            <h3>E-commerce</h3><p>Digital commerce brands serving customers across markets.</p>
+            <div class="subbrands"><div class="subbrand">VANTEZa BD <span>Bangladesh · E-commerce</span></div><div class="subbrand">VANTEZa UAE <span>United Arab Emirates · E-commerce</span></div></div>
+          </article>
+          <article class="business-card">
+            <div class="card-top"><div class="icon">⌘</div><span class="status">Active products</span></div>
+            <h3>Technology & Software</h3><p>Digital products and business tools designed to simplify operations.</p>
+            <div class="subbrands"><div class="subbrand">MenuPilot <span>Restaurant Management System</span></div><div class="subbrand">MenuPilot Central Procurement <span>Restaurant & Supplier Procurement Network</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="future" id="vision">
+      <div class="container">
+        <div class="section-head"><div class="section-tag">Looking ahead</div><h2>Future ventures, built on opportunity.</h2><p>Our portfolio is designed to evolve as new ideas, markets and partnerships emerge.</p></div>
+        <div class="future-box"><div><h3>Future Ventures</h3><p>Exploring new businesses and strategic opportunities across emerging sectors. New ventures will be introduced as they are developed and ready to serve their markets.</p></div><div class="future-icon">↗</div></div>
+      </div>
+    </section>
+
+    <section class="values">
+      <div class="container">
+        <div class="section-head center"><div class="section-tag">What guides us</div><h2>Our approach to business</h2><p>Principles that shape how we build, collaborate and move forward.</p></div>
+        <div class="value-grid">
+          <div class="value"><div class="icon">✦</div><strong>Innovation</strong><p>Seeking practical, thoughtful ways to solve business challenges.</p></div>
+          <div class="value"><div class="icon">◎</div><strong>Integrity</strong><p>Building trust through responsible decisions and clear communication.</p></div>
+          <div class="value"><div class="icon">↗</div><strong>Growth</strong><p>Creating opportunities for brands, partners and the communities they serve.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-info"><div class="section-head"><div class="section-tag">Get in touch</div><h2>Let’s create new opportunities.</h2><p>Interested in our businesses, a potential partnership or a new opportunity? Send us a message and tell us how we can connect.</p></div><div class="contact-note">This is a starter contact form. Connect it to your business email or a form service before publishing so messages can be received.</div></div>
+        <form class="contact-form" id="contactForm">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+          <div class="field"><label for="topic">What would you like to discuss?</label><select id="topic" name="topic"><option>General enquiry</option><option>Business partnership</option><option>E-commerce</option><option>Technology & MenuPilot</option><option>Future venture</option></select></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message..." required></textarea></div>
+          <button class="btn" type="submit">Prepare Message&nbsp; →</button><div class="form-msg" id="formMsg" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div><a class="brand" href="#home"><span class="mark">T</span><span>TRIVANTA GLOBAL<small>PARENT COMPANY</small></span></a><p>Building Businesses. Connecting Markets. Creating Opportunities.</p></div>
+        <div class="footer-links"><a href="#about">About</a><a href="#businesses">Businesses</a><a href="#vision">Future Ventures</a><a href="#contact">Contact</a></div>
+      </div>
+      <div class="copyright"><span>© <span id="year"></span> Trivanta Global. All rights reserved.</span><span>A Diversified Business Group</span></div>
+    </div>
+  </footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'), navlinks=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰';});
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const d=new FormData(e.target);
+      const subject=encodeURIComponent('Trivanta Global website enquiry: '+d.get('topic'));
+      const body=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nTopic: '+d.get('topic')+'\n\nMessage:\n'+d.get('message'));
+      document.getElementById('formMsg').textContent='Your email app will open with the message prepared. Add Trivanta Global’s official email address before sending.';
+      window.location.href='mailto:?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
